@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/brian-team/brian2tools,13,11
+/brian-team/brian2tools/pulls,12,4
+/brian-team/brian2tools/issues,5,4
+/brian-team/brian2tools/pull/51,3,3
+/brian-team/brian2tools/blob/c55ab3fb0234d184cd3ca9eb46bb5ce537fbbe46/docs_sphinx/genindex.rst,2,2
+/brian-team/brian2tools/blob/master/README.rst,2,2
+/brian-team/brian2tools/pull/49,2,2
+/brian-team/brian2tools/pull/50,2,2
+/brian-team/brian2tools/releases/tag/0.1.1,2,2
+/brian-team/brian2tools/blob/master/.github/workflows/static_analysis.yml,2,1
